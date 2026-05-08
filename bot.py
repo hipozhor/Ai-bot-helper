@@ -12,7 +12,7 @@ bot_token = os.getenv("BOT_KEY")
 if not bot_token:
     exit("Error env")
 client = AsyncInferenceClient(
-    model=os.getenv("AI_MODEL"),
+    model="meta-llama/Meta-Llama-3-8B-Instruct",
     token=os.getenv("AI")
 )
 
